@@ -536,24 +536,9 @@ img {
 }
 
 @media (max-width: 650px) {
-  /* .header .container {
-		flex-direction: column;
-		gap: 10px;
-
-	}
-	.header__list {
-		flex-direction: column;
-		text-align: center;
-		gap: 10px;
-	} */
-
   .header .btn {
     display: none;
   }
-
-  /* .welcome {}
-	margin-top: -240px;
-} */
 
   .feedback__img {
     width: 200px;
